@@ -1,0 +1,4 @@
+models/final.safetensors filter=lfs diff=lfs merge=lfs -text
+models/ensemble/*/*.safetensors filter=lfs diff=lfs merge=lfs -text
+models/ensemble/*/*.json text eol=lf
+*.cbm binary

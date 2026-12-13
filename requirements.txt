@@ -1,0 +1,11 @@
+# Linux, Python 3.11. Install torch and torchvision with CUDA first (README).
+transformers==5.17.0
+tokenizers==0.23.3
+numpy==2.2.6
+safetensors==0.8.0
+huggingface-hub==1.33.0
+catboost==1.2.10
+bitsandbytes==0.50.2
+accelerate==1.16.0
+peft==0.22.0
+pillow==11.0.0

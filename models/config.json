@@ -1,0 +1,39 @@
+{
+  "rubert": {
+    "repository": "cointegrated/rubert-tiny2",
+    "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+    "sha256": {
+      "config.json": "adee8b3e344bcb8379f44d0b3577c267d52881341e05d973c43e49974778dfff",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "tokenizer.json": "45cc9f974145661db6bc020795839d1dc371adc19a9c78b910393209b4fe5efc",
+      "tokenizer_config.json": "74aab51b71a8d116c035464df96c600770f9844696b8965e397b2b1649010686",
+      "vocab.txt": "f056a69b097422652053bf87565c35543e5d81540ca4b7dddd28de4157a969e0"
+    }
+  },
+  "qwen": {
+    "repo": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "gemma": {
+    "repo": "google/gemma-4-12B-it",
+    "revision": "43c9d014b231474fa7212dbb48a762566c2b255d"
+  },
+  "sha256": {
+    "final.safetensors": "b01c41cc22b3c29d3a89bb0fb6db9d1ba8a529a2edd87e84e68eb87dbcd956be",
+    "ensemble/catboost.cbm": "fa4c1838612703102e02b9108662e54e54984850313689653e0fd1a9a4b486b3",
+    "ensemble/gemma/adapter_model.safetensors": "15ee399b0563e7afe78d14faefad5b77c23e1b71b0c1f26e654ee673e285ae2b",
+    "ensemble/qwen/adapter_model.safetensors": "038d07cd0a149dbdbb7f15c28f6077d65dea6685cd66d2fdae36e0c41931070f"
+  },
+  "weights": {
+    "gemma": 0.45,
+    "qwen": 0.45,
+    "rubert": 0.1
+  },
+  "thresholds": {
+    "Goods": -0.8786668461090348,
+    "Transport": -0.8675517497588164,
+    "Realty": -1.130824982723877,
+    "Services": -1.3424640005778379
+  },
+  "answer_sha256": "a6ef5c01a75435e450f25934ac71abe3507147ea1c7086fe9c4f904e0aa56b4c"
+}
